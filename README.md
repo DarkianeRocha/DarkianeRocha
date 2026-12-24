@@ -4,119 +4,119 @@
 
 <p align="center">
   Estudante de Análise e Desenvolvimento de Sistemas no IFPE, Campus Palmares.<br>
-  Explorando desenvolvimento, DevOps, UX/UI e pesquisa.
+  Construo projetos web, participo de hackathons e pesquiso como a tecnologia chega às pessoas.
 </p>
 
 <p align="center">
   <a href="#sobre">Sobre</a> &nbsp;·&nbsp;
-  <a href="#tecnologias">Tecnologias</a> &nbsp;·&nbsp;
   <a href="#projetos">Projetos</a> &nbsp;·&nbsp;
+  <a href="#tecnologias">Tecnologias</a> &nbsp;·&nbsp;
   <a href="#experiencias">Experiências</a> &nbsp;·&nbsp;
-  <a href="#interesses">Interesses</a> &nbsp;·&nbsp;
+  <a href="#pesquisa">Pesquisa</a> &nbsp;·&nbsp;
   <a href="#contato">Contato</a>
 </p>
 
 <a id="sobre"></a>
-<img src="./assets/sobre.jpg" width="100%" alt="Sobre mim">
+<h2><img src="./assets/sobre.jpg" width="100%" alt="Sobre mim"></h2>
 
-Comecei o curso de ADS em 2024 e ainda estou explorando a tecnologia, sem pressa de caber em uma área só. Hoje me interesso por desenvolvimento de software, infraestrutura, DevOps, UX/UI, pesquisa, inteligência artificial e acessibilidade digital.
+Entrei em ADS em 2024 e uso a graduação para conhecer a área por vários lados: programo nas disciplinas, desenho interfaces em hackathons, escrevo sobre acessibilidade e ajudo a organizar eventos de tecnologia.
 
-O que liga tudo isso é a relação entre tecnologia e pessoas: como um sistema muda a experiência, o comportamento e a forma de interagir de quem usa.
+Tenho interesse em desenvolvimento web e de software, DevOps e infraestrutura, UX/UI, pesquisa, inteligência artificial e acessibilidade digital. O que liga tudo isso é a vontade de entender como um sistema muda a vida de quem usa.
 
-Gosto de pesquisar, testar ideias e construir coisas em grupo.
-
-**Agora:** participo da trilha DevOps da APONTI Academy, vinculada à FAP (em andamento).
-
-<a id="tecnologias"></a>
-<img src="./assets/tecnologias.jpg" width="100%" alt="Tecnologias e ferramentas">
-
-Tecnologias com que tenho contato em disciplinas, projetos e estudos. Continuo aprendendo todas elas.
-
-**Linguagens**
-
-![Python](https://img.shields.io/badge/Python-2b1055?style=for-the-badge&logo=python&logoColor=e9dcff)
-![Java](https://img.shields.io/badge/Java-2b1055?style=for-the-badge&logo=openjdk&logoColor=e9dcff)
-![JavaScript](https://img.shields.io/badge/JavaScript-2b1055?style=for-the-badge&logo=javascript&logoColor=e9dcff)
-![TypeScript](https://img.shields.io/badge/TypeScript-2b1055?style=for-the-badge&logo=typescript&logoColor=e9dcff)
-
-**Web e bancos de dados**
-
-![HTML](https://img.shields.io/badge/HTML-5b21b6?style=for-the-badge&logo=html5&logoColor=e9dcff)
-![CSS](https://img.shields.io/badge/CSS-5b21b6?style=for-the-badge&logo=css&logoColor=e9dcff)
-![NestJS](https://img.shields.io/badge/NestJS-5b21b6?style=for-the-badge&logo=nestjs&logoColor=e9dcff)
-![TypeORM](https://img.shields.io/badge/TypeORM-5b21b6?style=for-the-badge&logo=typeorm&logoColor=e9dcff)
-![MySQL](https://img.shields.io/badge/MySQL-5b21b6?style=for-the-badge&logo=mysql&logoColor=e9dcff)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-5b21b6?style=for-the-badge&logo=postgresql&logoColor=e9dcff)
-
-**Ferramentas**
-
-![Git](https://img.shields.io/badge/Git-2b1055?style=for-the-badge&logo=git&logoColor=e9dcff)
-![GitHub](https://img.shields.io/badge/GitHub-2b1055?style=for-the-badge&logo=github&logoColor=e9dcff)
-![Vitest](https://img.shields.io/badge/Vitest-2b1055?style=for-the-badge&logo=vitest&logoColor=e9dcff)
-![Swagger](https://img.shields.io/badge/Swagger-2b1055?style=for-the-badge&logo=swagger&logoColor=e9dcff)
-![Figma](https://img.shields.io/badge/Figma-2b1055?style=for-the-badge&logo=figma&logoColor=e9dcff)
-
-**Métodos e práticas:** UML, Scrum, Kanban, prototipação de interfaces, pesquisa e documentação.
+**Em andamento:** trilha DevOps da APONTI Academy, vinculada à FAP.
 
 <a id="projetos"></a>
-<img src="./assets/projetos.jpg" width="100%" alt="Projetos em destaque">
+<h2><img src="./assets/projetos.jpg" width="100%" alt="Projetos em destaque"></h2>
 
 ### Achados e Perdidos
 
-Sistema para gerenciar objetos perdidos e encontrados, feito na disciplina de desenvolvimento web. Participei do desenvolvimento, dos testes, da documentação e da validação de funcionalidades.
+Sistema web para registrar e gerenciar objetos perdidos e encontrados.
 
-`NestJS` `TypeScript` `PostgreSQL` `TypeORM` `Vitest` `Swagger`
+- **Contexto:** projeto acadêmico da disciplina de desenvolvimento web.
+- **Minha participação:** desenvolvimento, testes, documentação e validação de funcionalidades.
+- **Tecnologias:** NestJS, TypeScript, PostgreSQL, TypeORM, Vitest e Swagger.
 
 ### SUBTOM
 
-Você digita um código HEX e o site mostra o nome da cor, os valores em RGB, HSL e CMYK e uma paleta de tons. Os dados vêm da The Color API. Começou como atividade acadêmica.
+Consulta de cores: você digita um código HEX e recebe o nome da cor, os valores em RGB, HSL e CMYK e uma paleta de tons.
 
-`HTML` `Tailwind CSS` `JavaScript` `Fetch API`
+- **Contexto:** atividade acadêmica, com ideia de evoluir como estudo de front-end.
+- **Minha participação:** interface, validação do código digitado e integração com a The Color API.
+- **Tecnologias:** HTML, Tailwind CSS e JavaScript.
+- **Links:** [código](https://github.com/DarkianeRocha/SUBTOM)
 
 <p align="center">
   <img src="./assets/subtom.png" width="80%" alt="Tela inicial do SUBTOM: fundo preto, título em letras serifadas, campo para digitar um código HEX e botão Revelar.">
 </p>
 
-[Ver código](https://github.com/DarkianeRocha/SUBTOM)
-
 ### BuscaPoke
 
-Projeto da disciplina de desenvolvimento web que consulta a PokéAPI. Lista pokémons, busca pelo nome e avisa quando os dados estão carregando ou quando algo dá errado.
+Catálogo de pokémons com busca por nome e dados em tempo real da PokéAPI.
 
-`HTML` `Tailwind CSS` `JavaScript` `Fetch API`
+- **Contexto:** projeto acadêmico da disciplina de desenvolvimento web.
+- **Minha participação:** layout responsivo, consumo da API e avisos de carregamento e de erro.
+- **Tecnologias:** HTML, Tailwind CSS e JavaScript.
+- **Links:** [site](https://darkianerocha.github.io/BuscaPoke/) · [código](https://github.com/DarkianeRocha/BuscaPoke)
 
-[Abrir o site](https://darkianerocha.github.io/BuscaPoke/) &nbsp;·&nbsp; [Ver código](https://github.com/DarkianeRocha/BuscaPoke)
+<a id="tecnologias"></a>
+<h2><img src="./assets/tecnologias.jpg" width="100%" alt="Tecnologias e ferramentas"></h2>
 
-### Hackathons e colaborações
+O que já usei em disciplinas, projetos e estudos:
 
-| Onde | Minha contribuição |
+| Categoria | Tecnologias |
 | :--- | :--- |
-| **Hacka Garanhuns, 2026**<br>Equipe LASTRO, 5º lugar | UX/UI, fluxos de navegação, interface, estruturação da solução e apresentação da proposta. A equipe também participou da batalha de pitches AgresTI. |
-| **Hackathon em Arcoverde, maio de 2026**<br>Kyu Corp / KYR TravelTech | UX/UI, interface e apresentação da solução. |
-| **Grupo de Desenvolvimento de Jogos (GDJ)** | Game design: contribuí com ideias para jogos que chegaram a ser lançados. |
+| **Linguagens** | Python, Java, JavaScript, TypeScript |
+| **Desenvolvimento web** | HTML, CSS, Tailwind CSS, NestJS |
+| **Bancos de dados** | MySQL, PostgreSQL, TypeORM |
+| **Testes e documentação** | Vitest, Swagger |
+| **Ferramentas** | Git, GitHub, Figma |
+| **Métodos** | UML, Scrum, Kanban, prototipação de interfaces, pesquisa e documentação |
 
 <a id="experiencias"></a>
-<img src="./assets/experiencias.jpg" width="100%" alt="Experiências acadêmicas">
+<h2><img src="./assets/experiencias.jpg" width="100%" alt="Experiências e atividades"></h2>
 
-**UX Inclusiva em Plataformas de Ensino de Programação: Barreiras e Estratégias de Acessibilidade Digital para Estudantes Neurodivergentes e com Deficiência**
+**Hackathons**
 
-Trabalho acadêmico feito em colaboração, sobre barreiras no ensino de programação, desenho universal para aprendizagem e acessibilidade digital. Foi selecionado entre os dez melhores em um concurso de escrita acadêmica.
+- **Hacka Garanhuns 2026, equipe LASTRO: 5º lugar.** Contribuí com UX/UI, fluxos de navegação, estruturação da solução e apresentação da proposta. A equipe também participou da batalha de pitches AgresTI.
+- **Hackathon em Arcoverde, maio de 2026, Kyu Corp / KYR TravelTech.** Colaborei com UX/UI, interface e apresentação da solução.
 
-- **Ensino:** voluntária em projeto de informática básica e tecnologia.
-- **Pesquisa:** participação em projeto sobre perspectivas de leitura, ligado à literatura portuguesa.
-- **Extensão:** participação em projeto de produção de podcast, também ligado à literatura portuguesa.
-- **Organização de eventos:** colaboração no FLISoL e na SNCT.
-- **Participação em eventos:** CONNEPI e Mulheres Tech Sim Senhor.
+**Colaboração e voluntariado**
+
+- **Grupo de Desenvolvimento de Jogos (GDJ):** ideias e concepção de jogos que chegaram a ser lançados.
+- **Ensino de informática básica e tecnologia:** voluntária.
+- **FLISoL e SNCT:** colaboração na organização.
+
+**Participação em eventos:** CONNEPI e Mulheres Tech Sim Senhor.
+
+<a id="pesquisa"></a>
+<h2><img src="./assets/pesquisa.jpg" width="100%" alt="Pesquisa e produção acadêmica"></h2>
+
+### UX inclusiva no ensino de programação
+
+Trabalho feito em colaboração e **selecionado entre os dez melhores em um concurso de escrita acadêmica**. Ele discute as barreiras que estudantes neurodivergentes e com deficiência encontram em plataformas de ensino de programação e reúne estratégias de acessibilidade digital e desenho universal para aprendizagem.
+
+<details>
+<summary>Título completo</summary>
+<br>
+
+*UX Inclusiva em Plataformas de Ensino de Programação: Barreiras e Estratégias de Acessibilidade Digital para Estudantes Neurodivergentes e com Deficiência*
+
+</details>
+
+### Pesquisa e extensão em literatura portuguesa
+
+- **Pesquisa:** participação em projeto sobre perspectivas de leitura.
+- **Extensão:** participação em projeto de produção de podcast.
 
 <a id="interesses"></a>
-<img src="./assets/interesses.jpg" width="100%" alt="Interesses pessoais">
+<h2><img src="./assets/interesses.jpg" width="100%" alt="Interesses pessoais"></h2>
 
-Rock, heavy metal e punk no fone, de preferência com café do lado. Também gosto de games, RPG, fantasia e universos fictícios, e a estética gótica acaba aparecendo no que eu crio, inclusive na cena lá de cima.
+Rock, heavy metal e punk no fone, de preferência com café do lado. Gosto também de games, RPG, fantasia e da estética gótica que aparece na cena lá de cima.
 
 <a id="contato"></a>
-<img src="./assets/contato.jpg" width="100%" alt="Contato">
+<h2><img src="./assets/contato.jpg" width="100%" alt="Contato"></h2>
 
-Aberta a conversas sobre projetos, estudos e oportunidades na área.
+Aberta a conversas sobre estágio, residência, pesquisa e projetos.
 
 [![GitHub](https://img.shields.io/badge/GitHub-5b21b6?style=for-the-badge&logo=github&logoColor=e9dcff)](https://github.com/DarkianeRocha)
 
