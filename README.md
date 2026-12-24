@@ -1,69 +1,126 @@
-<!-- Troque DarkianeRocha, SEU_LINKEDIN, SEU_EMAIL, PROJETO_1 a 3 e o que estiver entre [colchetes]. -->
+<img src="./assets/banner.webp" width="100%" alt="Darkiane, Análise e Desenvolvimento de Sistemas. Ilustração de um quarto gamer gótico em neon roxo, com uma catedral no monitor, um gato preto dormindo e chuva na janela.">
 
-<img src="./assets/banner.webp" width="100%" alt="Darkiane, Análise e Desenvolvimento de Sistemas: quarto gamer gótico em neon roxo, com castelo no monitor, gato preto dormindo e chuva na janela">
-
-<img src="./assets/sobre.jpg" width="100%" alt="Sobre">
-
-```text
-              |                    darkiane@cripta
-             -+-                   ------------------------------------------
-              |                    Área ........ Análise e Desenvolvimento
-             / \                                 de Sistemas
-      |     /   \     |            Base ........ [sua cidade]
-     -+-   /     \   -+-           Foco ........ [ex.: back-end, web, dados]
-      |   /  .-.  \   |            Estudando ... [o que você está aprendendo]
-     / \ |  ( + )  | / \           Tema ........ neon roxo no escuro
-    /   \|   '-'   |/   \          Volume ...... no talo
-   |  _  |    _    |  _  |         ------------------------------------------
-   | / \ |   / \   | / \ |         $ ./darkiane --iniciar
-   | | | |  /   \  | | | |         [ ok ] neon e amplificador ligados
-   | | | |  | | |  | | | |         [ ok ] café passado, gato dormindo
-___|_|_|_|__|_|_|__|_|_|_|___      [ ok ] pronto para quebrar e reconstruir
-```
-
-<img src="./assets/arsenal.jpg" width="100%" alt="Arsenal">
-
-<!-- Deixe só o que você usa. Para criar outro: copie uma linha e troque o nome e o logo (simpleicons.org). -->
+<h3 align="center">Oi, eu sou a Darkiane Rocha, mas pode me chamar de Dark.</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/JAVA-0d0717?style=for-the-badge&logo=openjdk&logoColor=e9dcff" alt="Java">
-  <img src="https://img.shields.io/badge/PYTHON-5b21b6?style=for-the-badge&logo=python&logoColor=e9dcff" alt="Python">
-  <img src="https://img.shields.io/badge/JAVASCRIPT-0d0717?style=for-the-badge&logo=javascript&logoColor=e9dcff" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML5-5b21b6?style=for-the-badge&logo=html5&logoColor=e9dcff" alt="HTML5">
-  <br>
-  <img src="https://img.shields.io/badge/MYSQL-5b21b6?style=for-the-badge&logo=mysql&logoColor=e9dcff" alt="MySQL">
-  <img src="https://img.shields.io/badge/GIT-0d0717?style=for-the-badge&logo=git&logoColor=e9dcff" alt="Git">
-  <img src="https://img.shields.io/badge/LINUX-5b21b6?style=for-the-badge&logo=linux&logoColor=e9dcff" alt="Linux">
-  <img src="https://img.shields.io/badge/DOCKER-0d0717?style=for-the-badge&logo=docker&logoColor=e9dcff" alt="Docker">
+  Estudante de Análise e Desenvolvimento de Sistemas no IFPE, Campus Palmares.<br>
+  Explorando desenvolvimento, DevOps, UX/UI e acessibilidade digital.
 </p>
-
-<img src="./assets/projetos.jpg" width="100%" alt="Projetos">
-
-| Nº | Projeto | O que faz | Feito com |
-| :---: | :--- | :--- | :--- |
-| **I** | [**[PROJETO 1]**](https://github.com/DarkianeRocha/PROJETO_1) | [em uma frase] | [tecnologias] |
-| **II** | [**[PROJETO 2]**](https://github.com/DarkianeRocha/PROJETO_2) | [em uma frase] | [tecnologias] |
-| **III** | [**[PROJETO 3]**](https://github.com/DarkianeRocha/PROJETO_3) | [em uma frase] | [tecnologias] |
-
-<img src="./assets/registros.jpg" width="100%" alt="Registros">
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=DarkianeRocha&show_icons=true&locale=pt-br&hide_border=true&bg_color=0d0717&title_color=b46bff&icon_color=b46bff&text_color=e9dcff" alt="Estatísticas do GitHub">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DarkianeRocha&layout=compact&locale=pt-br&hide_border=true&bg_color=0d0717&title_color=b46bff&text_color=e9dcff" alt="Linguagens mais usadas">
+  <a href="#sobre">Sobre</a> &nbsp;·&nbsp;
+  <a href="#tecnologias">Tecnologias</a> &nbsp;·&nbsp;
+  <a href="#projetos">Projetos</a> &nbsp;·&nbsp;
+  <a href="#experiencias">Experiências</a> &nbsp;·&nbsp;
+  <a href="#interesses">Interesses</a> &nbsp;·&nbsp;
+  <a href="#contato">Contato</a>
 </p>
 
-<img src="./assets/setlist.jpg" width="100%" alt="Setlist">
+<a id="sobre"></a>
+<img src="./assets/sobre.jpg" width="100%" alt="Sobre mim">
 
-```text
- 01   BRING ME THE HORIZON ......... para quebrar tudo e refazer melhor
- 02   MOTIONLESS IN WHITE .......... para programar de madrugada
- 03   AC/DC ........................ para subir em produção
-```
+Comecei o curso de ADS em 2024 e ainda estou explorando a tecnologia, sem pressa de caber em uma área só. Hoje me interesso por desenvolvimento de software, infraestrutura, DevOps, UX/UI, pesquisa, inteligência artificial e acessibilidade digital.
 
+O que liga tudo isso é a relação entre tecnologia e pessoas: como um sistema muda a experiência, o comportamento e a forma de interagir de quem usa.
+
+Gosto de pesquisar, testar ideias e construir coisas em grupo.
+
+**Agora:** participo da trilha DevOps da APONTI Academy, vinculada à FAP (em andamento).
+
+<a id="tecnologias"></a>
+<img src="./assets/tecnologias.jpg" width="100%" alt="Tecnologias e ferramentas">
+
+Tecnologias com que tenho contato em disciplinas, projetos e estudos. Continuo aprendendo todas elas.
+
+**Linguagens**
+
+![Python](https://img.shields.io/badge/Python-2b1055?style=for-the-badge&logo=python&logoColor=e9dcff)
+![Java](https://img.shields.io/badge/Java-2b1055?style=for-the-badge&logo=openjdk&logoColor=e9dcff)
+![JavaScript](https://img.shields.io/badge/JavaScript-2b1055?style=for-the-badge&logo=javascript&logoColor=e9dcff)
+![TypeScript](https://img.shields.io/badge/TypeScript-2b1055?style=for-the-badge&logo=typescript&logoColor=e9dcff)
+
+**Web e bancos de dados**
+
+![HTML](https://img.shields.io/badge/HTML-5b21b6?style=for-the-badge&logo=html5&logoColor=e9dcff)
+![CSS](https://img.shields.io/badge/CSS-5b21b6?style=for-the-badge&logo=css&logoColor=e9dcff)
+![NestJS](https://img.shields.io/badge/NestJS-5b21b6?style=for-the-badge&logo=nestjs&logoColor=e9dcff)
+![TypeORM](https://img.shields.io/badge/TypeORM-5b21b6?style=for-the-badge&logo=typeorm&logoColor=e9dcff)
+![MySQL](https://img.shields.io/badge/MySQL-5b21b6?style=for-the-badge&logo=mysql&logoColor=e9dcff)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-5b21b6?style=for-the-badge&logo=postgresql&logoColor=e9dcff)
+
+**Ferramentas**
+
+![Git](https://img.shields.io/badge/Git-2b1055?style=for-the-badge&logo=git&logoColor=e9dcff)
+![GitHub](https://img.shields.io/badge/GitHub-2b1055?style=for-the-badge&logo=github&logoColor=e9dcff)
+![Vitest](https://img.shields.io/badge/Vitest-2b1055?style=for-the-badge&logo=vitest&logoColor=e9dcff)
+![Swagger](https://img.shields.io/badge/Swagger-2b1055?style=for-the-badge&logo=swagger&logoColor=e9dcff)
+![Figma](https://img.shields.io/badge/Figma-2b1055?style=for-the-badge&logo=figma&logoColor=e9dcff)
+
+**Métodos e práticas:** UML, Scrum, Kanban, prototipação de interfaces, pesquisa e documentação.
+
+<a id="projetos"></a>
+<img src="./assets/projetos.jpg" width="100%" alt="Projetos em destaque">
+
+### Achados e Perdidos
+
+Sistema para gerenciar objetos perdidos e encontrados, feito na disciplina de desenvolvimento web. Participei do desenvolvimento, dos testes, da documentação e da validação de funcionalidades.
+
+`NestJS` `TypeScript` `PostgreSQL` `TypeORM` `Vitest` `Swagger`
+
+### SUBTOM
+
+Você digita um código HEX e o site mostra o nome da cor, os valores em RGB, HSL e CMYK e uma paleta de tons. Os dados vêm da The Color API. Começou como atividade acadêmica.
+
+`HTML` `Tailwind CSS` `JavaScript` `Fetch API`
+
+<p align="center">
+  <img src="./assets/subtom.png" width="80%" alt="Tela inicial do SUBTOM: fundo preto, título em letras serifadas, campo para digitar um código HEX e botão Revelar.">
+</p>
+
+[Ver código](https://github.com/DarkianeRocha/SUBTOM)
+
+### BuscaPoke
+
+Projeto da disciplina de desenvolvimento web que consulta a PokéAPI. Lista pokémons, busca pelo nome e avisa quando os dados estão carregando ou quando algo dá errado.
+
+`HTML` `Tailwind CSS` `JavaScript` `Fetch API`
+
+[Abrir o site](https://darkianerocha.github.io/BuscaPoke/) &nbsp;·&nbsp; [Ver código](https://github.com/DarkianeRocha/BuscaPoke)
+
+### Hackathons e colaborações
+
+| Onde | Minha contribuição |
+| :--- | :--- |
+| **Hacka Garanhuns, 2026**<br>Equipe LASTRO, 5º lugar | UX/UI, fluxos de navegação, interface, estruturação da solução e apresentação da proposta. A equipe também participou da batalha de pitches AgresTI. |
+| **Hackathon em Arcoverde, maio de 2026**<br>Kyu Corp / KYR TravelTech | UX/UI, interface e apresentação da solução. |
+| **Grupo de Desenvolvimento de Jogos (GDJ)** | Game design: contribuí com ideias para jogos que chegaram a ser lançados. |
+
+<a id="experiencias"></a>
+<img src="./assets/experiencias.jpg" width="100%" alt="Experiências acadêmicas">
+
+**UX Inclusiva em Plataformas de Ensino de Programação: Barreiras e Estratégias de Acessibilidade Digital para Estudantes Neurodivergentes e com Deficiência**
+
+Trabalho acadêmico feito em colaboração, sobre barreiras no ensino de programação, desenho universal para aprendizagem e acessibilidade digital. Foi selecionado entre os dez melhores em um concurso de escrita acadêmica.
+
+- **Ensino:** voluntária em projeto de informática básica e tecnologia.
+- **Pesquisa:** participação em projeto sobre perspectivas de leitura, ligado à literatura portuguesa.
+- **Extensão:** participação em projeto de produção de podcast, também ligado à literatura portuguesa.
+- **Organização de eventos:** colaboração no FLISoL e na SNCT.
+- **Participação em eventos:** CONNEPI e Mulheres Tech Sim Senhor.
+
+<a id="interesses"></a>
+<img src="./assets/interesses.jpg" width="100%" alt="Interesses pessoais">
+
+Rock, heavy metal e punk no fone, de preferência com café do lado. Também gosto de games, RPG, fantasia e universos fictícios, e a estética gótica acaba aparecendo no que eu crio, inclusive na cena lá de cima.
+
+<a id="contato"></a>
 <img src="./assets/contato.jpg" width="100%" alt="Contato">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/SEU_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-5b21b6?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:SEU_EMAIL"><img src="https://img.shields.io/badge/E--MAIL-0d0717?style=for-the-badge" alt="E-mail"></a>
-  <a href="https://github.com/DarkianeRocha?tab=repositories"><img src="https://img.shields.io/badge/REPOSIT%C3%93RIOS-5b21b6?style=for-the-badge" alt="Repositórios"></a>
-</p>
+Aberta a conversas sobre projetos, estudos e oportunidades na área.
+
+[![GitHub](https://img.shields.io/badge/GitHub-5b21b6?style=for-the-badge&logo=github&logoColor=e9dcff)](https://github.com/DarkianeRocha)
+
+<!-- Para mostrar, preencha os dados e tire cada linha de dentro deste comentário:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-5b21b6?style=for-the-badge)](https://www.linkedin.com/in/SEU_LINKEDIN)
+[![E-mail](https://img.shields.io/badge/E--mail-5b21b6?style=for-the-badge)](mailto:SEU_EMAIL)
+-->
