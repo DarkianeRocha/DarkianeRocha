@@ -4,7 +4,7 @@
 
 <p align="center">
   Estudante de Análise e Desenvolvimento de Sistemas no IFPE, Campus Palmares.<br>
-  Explorando desenvolvimento, DevOps, UX/UI e acessibilidade digital.
+  Explorando desenvolvimento, DevOps, UX/UI e pesquisa.
 </p>
 
 <p align="center">
