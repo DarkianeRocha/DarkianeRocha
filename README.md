@@ -58,6 +58,12 @@ Catálogo de pokémons com busca por nome e dados em tempo real da PokéAPI.
 - **Tecnologias:** HTML, Tailwind CSS e JavaScript.
 - **Links:** [site](https://darkianerocha.github.io/BuscaPoke/) · [código](https://github.com/DarkianeRocha/BuscaPoke)
 
+### Projetos de interface
+
+Telas, fluxos e protótipos que fiz no Figma, com o que aprendi e o que mudaria em cada um.
+
+- **Links:** [portfólio de UX/UI](https://www.figma.com/design/01S2sIN3EGbVR90vAYaPen/PORTF%C3%93LIO-DARKIANE?node-id=0-1)
+
 <a id="tecnologias"></a>
 <h2><img src="./assets/tecnologias.jpg" width="100%" alt="Tecnologias e ferramentas"></h2>
 
@@ -118,9 +124,9 @@ Rock, heavy metal e punk no fone, de preferência com café do lado. Gosto tamb�
 
 Aberta a conversas sobre estágio, residência, pesquisa e projetos.
 
-[![GitHub](https://img.shields.io/badge/GitHub-5b21b6?style=for-the-badge&logo=github&logoColor=e9dcff)](https://github.com/DarkianeRocha)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-5b21b6?style=for-the-badge)](https://www.linkedin.com/in/darkiane-naiara-62bb03412/)
+[![Portfólio de UX/UI](https://img.shields.io/badge/Portf%C3%B3lio%20UX%2FUI-5b21b6?style=for-the-badge&logo=figma&logoColor=e9dcff)](https://www.figma.com/design/01S2sIN3EGbVR90vAYaPen/PORTF%C3%93LIO-DARKIANE?node-id=0-1)
+[![E-mail](https://img.shields.io/badge/E--mail-5b21b6?style=for-the-badge&logo=gmail&logoColor=e9dcff)](mailto:darkrochadev@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-2b1055?style=for-the-badge&logo=github&logoColor=e9dcff)](https://github.com/DarkianeRocha)
 
-<!-- Para mostrar, preencha os dados e tire cada linha de dentro deste comentário:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-5b21b6?style=for-the-badge)](https://www.linkedin.com/in/SEU_LINKEDIN)
-[![E-mail](https://img.shields.io/badge/E--mail-5b21b6?style=for-the-badge)](mailto:SEU_EMAIL)
--->
+**E-mail:** darkrochadev@gmail.com
